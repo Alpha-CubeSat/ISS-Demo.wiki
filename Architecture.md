@@ -2,13 +2,12 @@
 
 
 
-
-| Color/Pattern  | Meaning                                                           |
-|----------------|-------------------------------------------------------------------|
-| Solid White    | Standby Mode                                                      |
-| Blinking White | Safe Hold Mode                                                    |
-| Solid Green    | Armed Mode                                                        |
-| Solid Yellow   | Arm timeout was reached, or a command was received when not armed |
-| Solid Blue     | An action is underway                                             |
-| Blinking Blue  | Automated Sequence Mode                                           |
-| Solid Purple   | Open Loop Mode                                                    |
+| Color/Pattern  | Meaning                                                              |
+|----------------|----------------------------------------------------------------------|
+| Solid White    | Standby Mode                                                         |
+| Blinking White | Safe Hold Mode                                                       |
+| Solid Green    | Armed Mode                                                           |
+| Solid Yellow   | Arm timeout was reached, or a <br>command was received when not armed |
+| Solid Blue     | An action is underway                                                |
+| Blinking Blue  | Automated Sequence Mode                                              |
+| Solid Purple   | Open Loop Mode                                                       |
